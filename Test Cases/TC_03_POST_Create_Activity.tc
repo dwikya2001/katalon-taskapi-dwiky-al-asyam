@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_03_POST_Create_Activity</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>689cb8b4-0fc6-4ed0-b00b-d975d7edbecd</testCaseGuid>
+</TestCaseEntity>
